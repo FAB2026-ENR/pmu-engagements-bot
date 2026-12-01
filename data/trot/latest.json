@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T08:38:15.695541+00:00",
+  "generatedAt": "2026-12-01T10:08:04.590474+00:00",
   "entries": [
     {
       "reunion": "R1",
@@ -5026,6 +5026,7 @@
       "infosCheval": {
         "deferre": "DEFERRE_ANTERIEURS_POSTERIEURS",
         "placeCorde": 5,
+        "poidsConditionMonte": 0,
         "handicapDistance": 2100,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 14,
@@ -5726,6 +5727,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -5775,6 +5778,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -5791,7 +5796,7 @@
       "reunion": "R2",
       "course": "C1",
       "cheval": "LATIN KRONOS",
-      "jockey": "F. ABELLAN",
+      "jockey": "J. RIERA S.",
       "entraineur": "F. ABELLAN",
       "musique": "0a0a6a7a7aDa",
       "prixJour": 4000,
@@ -5808,7 +5813,7 @@
         "nombrePlacesTroisieme": 0,
         "age": 5,
         "sexe": "MALES",
-        "driverChange": false,
+        "driverChange": true,
         "jumentPleine": false,
         "indicateurInedit": false,
         "supplement": 0,
@@ -5824,6 +5829,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -5873,6 +5880,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -5922,6 +5931,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -5972,6 +5983,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6021,6 +6034,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6071,6 +6086,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6121,6 +6138,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6170,6 +6189,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6186,7 +6207,7 @@
       "reunion": "R2",
       "course": "C1",
       "cheval": "NIGHT OF THUNDER",
-      "jockey": "J.A. HERNANDEZ N.",
+      "jockey": "F. BENNASAR",
       "entraineur": "J.A. HERNANDEZ N.",
       "musique": "3aDaRa1a7a7a",
       "prixJour": 4000,
@@ -6203,7 +6224,7 @@
         "nombrePlacesTroisieme": 0,
         "age": 3,
         "sexe": "FEMELLES",
-        "driverChange": false,
+        "driverChange": true,
         "jumentPleine": false,
         "indicateurInedit": false,
         "supplement": 0,
@@ -6219,6 +6240,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6268,6 +6291,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6318,6 +6343,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6367,6 +6394,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6417,6 +6446,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6466,6 +6497,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6515,6 +6548,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6565,6 +6600,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6615,6 +6652,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6664,6 +6703,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6713,6 +6754,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6763,6 +6806,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6812,6 +6857,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6861,6 +6908,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6910,6 +6959,8 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -6960,6 +7011,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7010,6 +7063,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7059,6 +7114,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7109,6 +7166,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7158,6 +7217,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7208,6 +7269,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7258,6 +7321,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7307,6 +7372,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7357,6 +7424,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7407,6 +7476,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7456,6 +7527,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7505,6 +7578,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7555,6 +7630,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7605,6 +7682,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7654,6 +7733,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7703,6 +7784,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7752,6 +7835,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7801,6 +7886,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7850,6 +7937,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7900,6 +7989,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7949,6 +8040,8 @@
       "infosCourse": {
         "distance": 1650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -7999,6 +8092,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8048,6 +8143,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8097,6 +8194,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8146,6 +8245,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8196,6 +8297,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8245,6 +8348,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8295,6 +8400,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8344,6 +8451,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8393,6 +8502,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8442,6 +8553,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8491,6 +8604,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8540,6 +8655,8 @@
       "infosCourse": {
         "distance": 2650,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
+        "typePiste": "SABLE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -8590,6 +8707,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8639,6 +8757,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8688,6 +8807,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8737,6 +8857,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8786,6 +8907,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8835,6 +8957,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8884,6 +9007,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8933,6 +9057,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -8982,6 +9107,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -9032,6 +9158,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -9082,6 +9209,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -9131,6 +9259,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -9180,6 +9309,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -9229,6 +9359,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9278,6 +9409,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9327,6 +9459,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9376,6 +9509,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9426,6 +9560,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9475,6 +9610,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9524,6 +9660,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9574,6 +9711,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9623,6 +9761,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9672,6 +9811,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9722,6 +9862,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9771,6 +9912,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -9821,6 +9963,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9871,6 +10014,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9921,6 +10065,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9970,6 +10115,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10020,6 +10166,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10070,6 +10217,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10120,6 +10268,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10169,6 +10318,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10218,6 +10368,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10267,6 +10418,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10316,6 +10468,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10365,6 +10518,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10415,6 +10569,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10464,6 +10619,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10513,6 +10669,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10562,6 +10719,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10612,6 +10770,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10661,6 +10820,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10710,6 +10870,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10759,6 +10920,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10808,6 +10970,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10857,6 +11020,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10906,6 +11070,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10956,6 +11121,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11006,6 +11172,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11055,6 +11222,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11104,6 +11272,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11153,6 +11322,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11202,6 +11372,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11251,6 +11422,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11300,6 +11472,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11350,6 +11523,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11399,6 +11573,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11448,6 +11623,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11497,6 +11673,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11547,6 +11724,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11596,6 +11774,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11645,6 +11824,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11694,6 +11874,7 @@
       "infosCourse": {
         "distance": 2840,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11744,6 +11925,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11793,6 +11975,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11843,6 +12026,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11892,6 +12076,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11941,6 +12126,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11990,6 +12176,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12039,6 +12226,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12089,6 +12277,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12138,6 +12327,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12188,6 +12378,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 10,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12238,6 +12429,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12287,6 +12479,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12337,6 +12530,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12387,6 +12581,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12436,6 +12631,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12485,6 +12681,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12535,6 +12732,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12584,6 +12782,7 @@
       "infosCourse": {
         "distance": 1750,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12633,6 +12832,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12683,6 +12883,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12732,6 +12933,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12782,6 +12984,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12831,6 +13034,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12881,6 +13085,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12930,6 +13135,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -12979,6 +13185,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13028,6 +13235,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13078,6 +13286,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13128,6 +13337,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13177,6 +13387,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13226,6 +13437,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13275,6 +13487,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13324,6 +13537,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13373,6 +13587,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13422,6 +13637,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13471,6 +13687,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13520,6 +13737,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13569,6 +13787,7 @@
       "infosCourse": {
         "distance": 2300,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -13624,6 +13843,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -13676,6 +13897,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -13728,6 +13951,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -13785,6 +14010,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -13837,6 +14064,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -13890,6 +14119,8 @@
           "infosCourse": {
             "distance": 1650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -13942,6 +14173,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -13999,6 +14232,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -14052,6 +14287,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -14104,6 +14341,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -14156,6 +14395,8 @@
           "infosCourse": {
             "distance": 1650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -14209,6 +14450,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -14262,6 +14505,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -14655,6 +14900,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -14708,6 +14955,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -14765,6 +15014,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -14817,6 +15068,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -14874,6 +15127,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -14926,6 +15180,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -14979,6 +15234,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -15032,6 +15288,7 @@
           "infosCourse": {
             "distance": 1750,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15090,6 +15347,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15143,6 +15401,7 @@
           "infosCourse": {
             "distance": 1750,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15196,6 +15455,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15398,6 +15658,7 @@
           "infosCheval": {
             "deferre": "DEFERRE_ANTERIEURS_POSTERIEURS",
             "placeCorde": 5,
+            "poidsConditionMonte": 0,
             "handicapDistance": 2100,
             "oeilleres": "SANS_OEILLERES",
             "nombreCourses": 14,
@@ -15482,6 +15743,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15534,6 +15796,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15705,6 +15968,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15757,6 +16021,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 10,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15815,6 +16080,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15868,6 +16135,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15921,6 +16190,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15978,6 +16249,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16030,6 +16303,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16254,6 +16529,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16307,6 +16584,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16364,6 +16643,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -16417,6 +16697,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16469,6 +16750,7 @@
           "infosCourse": {
             "distance": 2840,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16521,6 +16803,7 @@
           "infosCourse": {
             "distance": 1750,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16579,6 +16862,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16632,6 +16917,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16684,6 +16971,8 @@
           "infosCourse": {
             "distance": 1650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16741,6 +17030,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16793,6 +17084,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16845,6 +17138,8 @@
           "infosCourse": {
             "distance": 1650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16902,6 +17197,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -16954,6 +17250,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17011,6 +17308,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -17063,6 +17361,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -17115,6 +17414,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17167,6 +17467,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17219,6 +17520,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 10,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17271,6 +17573,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17323,6 +17626,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17380,6 +17684,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -17433,6 +17738,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -17485,6 +17791,7 @@
           "infosCourse": {
             "distance": 2840,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17538,6 +17845,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 10,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17590,6 +17898,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17642,6 +17951,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17700,6 +18010,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17752,6 +18063,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17804,6 +18116,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17856,6 +18169,7 @@
           "infosCourse": {
             "distance": 2840,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17909,6 +18223,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 10,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -17962,6 +18277,7 @@
           "infosCourse": {
             "distance": 1750,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18014,6 +18330,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18066,6 +18383,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18123,6 +18441,7 @@
           "infosCourse": {
             "distance": 2840,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18176,6 +18495,7 @@
           "infosCourse": {
             "distance": 1750,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18234,6 +18554,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18287,6 +18609,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18339,6 +18663,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18392,6 +18718,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18444,6 +18772,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18496,6 +18826,8 @@
           "infosCourse": {
             "distance": 1650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18548,6 +18880,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -18600,6 +18934,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -18939,6 +19275,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18991,6 +19329,8 @@
           "infosCourse": {
             "distance": 1650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19043,6 +19383,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -19095,6 +19437,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -19152,6 +19496,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -19205,6 +19550,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19262,6 +19608,7 @@
           "infosCourse": {
             "distance": 2840,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19314,6 +19661,7 @@
           "infosCourse": {
             "distance": 1750,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19371,6 +19719,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19424,6 +19773,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19822,6 +20172,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -19875,6 +20226,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20153,6 +20505,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -20205,6 +20558,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20263,6 +20617,7 @@
           "infosCourse": {
             "distance": 2840,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20315,6 +20670,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20372,6 +20728,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20424,6 +20782,8 @@
           "infosCourse": {
             "distance": 2650,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20476,6 +20836,8 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
+            "typePiste": "SABLE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20533,6 +20895,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -20585,6 +20948,7 @@
           "infosCourse": {
             "distance": 2840,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -21150,6 +21514,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -21202,6 +21567,7 @@
           "infosCourse": {
             "distance": 2300,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
