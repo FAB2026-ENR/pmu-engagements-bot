@@ -1,6 +1,6 @@
 {
   "version": "9-trot2",
-  "generatedAt": "2026-12-03T21:08:07.174448+00:00",
+  "generatedAt": "2026-12-04T10:47:23.173221+00:00",
   "jours": [
     {
       "date": "2026-10-07",
@@ -291,9 +291,14 @@
       "date": "2026-12-03",
       "partants": 212,
       "avecArrivee": 207
+    },
+    {
+      "date": "2026-12-04",
+      "partants": 429,
+      "avecArrivee": 16
     }
   ],
-  "nPartants": 11270,
+  "nPartants": 11286,
   "classShiftDepuis": "9999-12-31",
   "buckets": [
     {
@@ -334,87 +339,87 @@
     },
     {
       "label": "2",
-      "n": 800,
-      "nRoi": 798,
+      "n": 801,
+      "nRoi": 799,
       "nGagnants": 117,
       "nPlaces": 309,
       "tauxGagnant": 14.6,
       "tauxPlace": 38.6,
       "coteGagnantMoyenne": 5.22,
-      "roiGagnant": -23.4,
-      "roiPlace": -20.6
+      "roiGagnant": -23.5,
+      "roiPlace": -20.7
     },
     {
       "label": "3",
-      "n": 1165,
-      "nRoi": 1162,
+      "n": 1166,
+      "nRoi": 1163,
       "nGagnants": 134,
-      "nPlaces": 367,
+      "nPlaces": 368,
       "tauxGagnant": 11.5,
-      "tauxPlace": 31.5,
+      "tauxPlace": 31.6,
       "coteGagnantMoyenne": 6.89,
       "roiGagnant": -20.6,
-      "roiPlace": -24.2
+      "roiPlace": -24.1
     },
     {
       "label": "4",
-      "n": 1466,
-      "nRoi": 1464,
+      "n": 1467,
+      "nRoi": 1465,
       "nGagnants": 135,
       "nPlaces": 406,
       "tauxGagnant": 9.2,
       "tauxPlace": 27.7,
       "coteGagnantMoyenne": 9.03,
-      "roiGagnant": -17.3,
-      "roiPlace": -23.8
+      "roiGagnant": -17.4,
+      "roiPlace": -23.9
     },
     {
       "label": "5",
-      "n": 1692,
-      "nRoi": 1690,
-      "nGagnants": 112,
-      "nPlaces": 344,
-      "tauxGagnant": 6.6,
-      "tauxPlace": 20.3,
+      "n": 1694,
+      "nRoi": 1692,
+      "nGagnants": 113,
+      "nPlaces": 345,
+      "tauxGagnant": 6.7,
+      "tauxPlace": 20.4,
       "coteGagnantMoyenne": 11.22,
-      "roiGagnant": -25.6,
-      "roiPlace": -32.3
+      "roiGagnant": -25.1,
+      "roiPlace": -32.2
     },
     {
       "label": "6",
-      "n": 1766,
-      "nRoi": 1764,
+      "n": 1770,
+      "nRoi": 1768,
       "nGagnants": 98,
       "nPlaces": 359,
       "tauxGagnant": 5.5,
       "tauxPlace": 20.3,
       "coteGagnantMoyenne": 13.85,
-      "roiGagnant": -23.1,
-      "roiPlace": -14.2
+      "roiGagnant": -23.2,
+      "roiPlace": -14.4
     },
     {
       "label": "7",
-      "n": 1572,
-      "nRoi": 1569,
+      "n": 1576,
+      "nRoi": 1573,
       "nGagnants": 80,
       "nPlaces": 258,
       "tauxGagnant": 5.1,
       "tauxPlace": 16.4,
       "coteGagnantMoyenne": 17.33,
-      "roiGagnant": -11.6,
-      "roiPlace": -17.1
+      "roiGagnant": -11.9,
+      "roiPlace": -17.3
     },
     {
       "label": "8",
-      "n": 1021,
-      "nRoi": 1020,
+      "n": 1024,
+      "nRoi": 1023,
       "nGagnants": 36,
-      "nPlaces": 132,
+      "nPlaces": 133,
       "tauxGagnant": 3.5,
-      "tauxPlace": 12.9,
+      "tauxPlace": 13.0,
       "coteGagnantMoyenne": 19.16,
-      "roiGagnant": -32.4,
-      "roiPlace": -29.0
+      "roiGagnant": -32.6,
+      "roiPlace": -28.7
     },
     {
       "label": "9",

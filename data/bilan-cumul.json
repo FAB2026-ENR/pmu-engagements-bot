@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "generatedAt": "2026-12-03T21:07:56.268916+00:00",
+  "generatedAt": "2026-12-04T10:46:43.243386+00:00",
   "jours": [
     {
       "date": "2026-10-02",
@@ -316,9 +316,14 @@
       "date": "2026-12-03",
       "partants": 252,
       "avecArrivee": 233
+    },
+    {
+      "date": "2026-12-04",
+      "partants": 219,
+      "avecArrivee": 41
     }
   ],
-  "nPartants": 10498,
+  "nPartants": 10539,
   "classShiftDepuis": "2026-10-04",
   "buckets": [
     {
@@ -335,123 +340,123 @@
     },
     {
       "label": "0",
-      "n": 538,
-      "nRoi": 538,
+      "n": 542,
+      "nRoi": 542,
       "nGagnants": 109,
-      "nPlaces": 263,
-      "tauxGagnant": 20.3,
-      "tauxPlace": 48.9,
+      "nPlaces": 264,
+      "tauxGagnant": 20.1,
+      "tauxPlace": 48.7,
       "coteGagnantMoyenne": 5.34,
-      "roiGagnant": 8.2,
-      "roiPlace": -10.6
+      "roiGagnant": 7.4,
+      "roiPlace": -10.9
     },
     {
       "label": "1",
-      "n": 902,
-      "nRoi": 901,
-      "nGagnants": 152,
-      "nPlaces": 389,
+      "n": 904,
+      "nRoi": 903,
+      "nGagnants": 153,
+      "nPlaces": 390,
       "tauxGagnant": 16.9,
       "tauxPlace": 43.1,
       "coteGagnantMoyenne": 4.48,
-      "roiGagnant": -24.4,
+      "roiGagnant": -24.0,
       "roiPlace": -19.6
     },
     {
       "label": "2",
-      "n": 1196,
-      "nRoi": 1190,
-      "nGagnants": 172,
-      "nPlaces": 470,
+      "n": 1199,
+      "nRoi": 1193,
+      "nGagnants": 173,
+      "nPlaces": 472,
       "tauxGagnant": 14.4,
-      "tauxPlace": 39.3,
+      "tauxPlace": 39.4,
       "coteGagnantMoyenne": 5.35,
-      "roiGagnant": -23.2,
-      "roiPlace": -20.1
+      "roiGagnant": -22.8,
+      "roiPlace": -20.0
     },
     {
       "label": "3",
-      "n": 1284,
-      "nRoi": 1284,
+      "n": 1288,
+      "nRoi": 1288,
       "nGagnants": 130,
       "nPlaces": 447,
       "tauxGagnant": 10.1,
-      "tauxPlace": 34.8,
+      "tauxPlace": 34.7,
       "coteGagnantMoyenne": 7.82,
-      "roiGagnant": -20.8,
-      "roiPlace": -21.6
+      "roiGagnant": -21.1,
+      "roiPlace": -21.9
     },
     {
       "label": "4",
-      "n": 1445,
-      "nRoi": 1441,
+      "n": 1450,
+      "nRoi": 1446,
       "nGagnants": 124,
-      "nPlaces": 416,
+      "nPlaces": 417,
       "tauxGagnant": 8.6,
       "tauxPlace": 28.8,
       "coteGagnantMoyenne": 9.27,
-      "roiGagnant": -20.2,
-      "roiPlace": -20.9
+      "roiGagnant": -20.5,
+      "roiPlace": -21.1
     },
     {
       "label": "5",
-      "n": 1320,
-      "nRoi": 1315,
+      "n": 1328,
+      "nRoi": 1323,
       "nGagnants": 101,
-      "nPlaces": 358,
-      "tauxGagnant": 7.7,
-      "tauxPlace": 27.1,
+      "nPlaces": 361,
+      "tauxGagnant": 7.6,
+      "tauxPlace": 27.2,
       "coteGagnantMoyenne": 9.77,
-      "roiGagnant": -25.0,
-      "roiPlace": -18.5
+      "roiGagnant": -25.4,
+      "roiPlace": -17.3
     },
     {
       "label": "6",
-      "n": 1231,
-      "nRoi": 1227,
+      "n": 1235,
+      "nRoi": 1231,
       "nGagnants": 99,
       "nPlaces": 296,
       "tauxGagnant": 8.0,
       "tauxPlace": 24.0,
       "coteGagnantMoyenne": 12.18,
-      "roiGagnant": -1.8,
-      "roiPlace": -8.3
+      "roiGagnant": -2.1,
+      "roiPlace": -8.6
     },
     {
       "label": "7",
-      "n": 924,
-      "nRoi": 922,
-      "nGagnants": 52,
-      "nPlaces": 175,
-      "tauxGagnant": 5.6,
+      "n": 931,
+      "nRoi": 929,
+      "nGagnants": 53,
+      "nPlaces": 176,
+      "tauxGagnant": 5.7,
       "tauxPlace": 18.9,
-      "coteGagnantMoyenne": 16.24,
-      "roiGagnant": -8.4,
-      "roiPlace": -17.2
+      "coteGagnantMoyenne": 16.58,
+      "roiGagnant": -5.4,
+      "roiPlace": -17.1
     },
     {
       "label": "8",
-      "n": 554,
-      "nRoi": 552,
+      "n": 557,
+      "nRoi": 555,
       "nGagnants": 15,
       "nPlaces": 69,
       "tauxGagnant": 2.7,
-      "tauxPlace": 12.5,
+      "tauxPlace": 12.4,
       "coteGagnantMoyenne": 19.51,
-      "roiGagnant": -50.5,
-      "roiPlace": -34.0
+      "roiGagnant": -50.8,
+      "roiPlace": -34.4
     },
     {
       "label": "9",
-      "n": 249,
-      "nRoi": 248,
+      "n": 250,
+      "nRoi": 249,
       "nGagnants": 7,
       "nPlaces": 30,
       "tauxGagnant": 2.8,
       "tauxPlace": 12.0,
       "coteGagnantMoyenne": 29.21,
-      "roiGagnant": -17.5,
-      "roiPlace": -19.9
+      "roiGagnant": -17.9,
+      "roiPlace": -20.2
     },
     {
       "label": "10+",
@@ -667,31 +672,31 @@
   "croisements": {
     "noteMin": 0,
     "noteMax": 1,
-    "n": 538,
+    "n": 542,
     "cote": [
       {
         "label": "moins de 3",
-        "n": 110,
-        "nRoi": 110,
+        "n": 111,
+        "nRoi": 111,
         "nGagnants": 47,
         "nPlaces": 89,
-        "tauxGagnant": 42.7,
-        "tauxPlace": 80.9,
+        "tauxGagnant": 42.3,
+        "tauxPlace": 80.2,
         "coteGagnantMoyenne": 2.13,
-        "roiGagnant": -8.8,
-        "roiPlace": -2.2
+        "roiGagnant": -9.6,
+        "roiPlace": -3.1
       },
       {
         "label": "3 à 5,9",
-        "n": 172,
-        "nRoi": 172,
+        "n": 175,
+        "nRoi": 175,
         "nGagnants": 37,
-        "nPlaces": 94,
-        "tauxGagnant": 21.5,
-        "tauxPlace": 54.7,
+        "nPlaces": 95,
+        "tauxGagnant": 21.1,
+        "tauxPlace": 54.3,
         "coteGagnantMoyenne": 3.93,
-        "roiGagnant": -15.5,
-        "roiPlace": -11.1
+        "roiGagnant": -17.0,
+        "roiPlace": -11.6
       },
       {
         "label": "6 à 11,9",
@@ -745,65 +750,65 @@
       },
       {
         "label": "3 à 4 courses",
-        "n": 130,
-        "nRoi": 130,
+        "n": 131,
+        "nRoi": 131,
         "nGagnants": 27,
         "nPlaces": 61,
-        "tauxGagnant": 20.8,
-        "tauxPlace": 46.9,
+        "tauxGagnant": 20.6,
+        "tauxPlace": 46.6,
         "coteGagnantMoyenne": 4.28,
-        "roiGagnant": -11.1,
-        "roiPlace": -19.7
+        "roiGagnant": -11.8,
+        "roiPlace": -20.3
       },
       {
         "label": "5 courses et plus",
-        "n": 294,
-        "nRoi": 294,
+        "n": 297,
+        "nRoi": 297,
         "nGagnants": 58,
-        "nPlaces": 142,
-        "tauxGagnant": 19.7,
-        "tauxPlace": 48.3,
+        "nPlaces": 143,
+        "tauxGagnant": 19.5,
+        "tauxPlace": 48.1,
         "coteGagnantMoyenne": 6.47,
-        "roiGagnant": 27.7,
-        "roiPlace": -7.0
+        "roiGagnant": 26.4,
+        "roiPlace": -7.3
       }
     ],
     "engagement": [
       {
         "label": "meilleur engagement de son entraîneur",
-        "n": 272,
-        "nRoi": 272,
+        "n": 274,
+        "nRoi": 274,
         "nGagnants": 56,
         "nPlaces": 141,
-        "tauxGagnant": 20.6,
-        "tauxPlace": 51.8,
+        "tauxGagnant": 20.4,
+        "tauxPlace": 51.5,
         "coteGagnantMoyenne": 6.24,
-        "roiGagnant": 28.4,
-        "roiPlace": -7.9
+        "roiGagnant": 27.5,
+        "roiPlace": -8.6
       },
       {
         "label": "autre cheval d'un entraîneur à 2+ partants",
-        "n": 106,
-        "nRoi": 106,
+        "n": 107,
+        "nRoi": 107,
         "nGagnants": 20,
         "nPlaces": 53,
-        "tauxGagnant": 18.9,
-        "tauxPlace": 50.0,
+        "tauxGagnant": 18.7,
+        "tauxPlace": 49.5,
         "coteGagnantMoyenne": 4.52,
-        "roiGagnant": -14.7,
-        "roiPlace": -13.9
+        "roiGagnant": -15.5,
+        "roiPlace": -14.7
       },
       {
         "label": "entraîneur à un seul partant",
-        "n": 160,
-        "nRoi": 160,
+        "n": 161,
+        "nRoi": 161,
         "nGagnants": 33,
-        "nPlaces": 69,
-        "tauxGagnant": 20.6,
-        "tauxPlace": 43.1,
+        "nPlaces": 70,
+        "tauxGagnant": 20.5,
+        "tauxPlace": 43.5,
         "coteGagnantMoyenne": 4.32,
-        "roiGagnant": -10.9,
-        "roiPlace": -12.9
+        "roiGagnant": -11.5,
+        "roiPlace": -12.3
       }
     ],
     "pays": [
@@ -821,15 +826,15 @@
       },
       {
         "label": "étranger",
-        "n": 379,
-        "nRoi": 379,
+        "n": 383,
+        "nRoi": 383,
         "nGagnants": 62,
-        "nPlaces": 164,
-        "tauxGagnant": 16.4,
-        "tauxPlace": 43.3,
+        "nPlaces": 165,
+        "tauxGagnant": 16.2,
+        "tauxPlace": 43.1,
         "coteGagnantMoyenne": 6.19,
-        "roiGagnant": 1.3,
-        "roiPlace": -20.0
+        "roiGagnant": 0.3,
+        "roiPlace": -20.4
       }
     ],
     "combinaison": [
@@ -873,15 +878,15 @@
       },
       {
         "label": "tous les autres chevaux de la tranche",
-        "n": 441,
-        "nRoi": 441,
+        "n": 445,
+        "nRoi": 445,
         "nGagnants": 80,
-        "nPlaces": 200,
-        "tauxGagnant": 18.1,
-        "tauxPlace": 45.4,
+        "nPlaces": 201,
+        "tauxGagnant": 18.0,
+        "tauxPlace": 45.2,
         "coteGagnantMoyenne": 5.61,
-        "roiGagnant": 1.8,
-        "roiPlace": -16.9
+        "roiGagnant": 0.9,
+        "roiPlace": -17.3
       }
     ]
   }
