@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "champs": {
     "course": [
       "cached",
@@ -57,8 +57,6 @@
       "allure",
       "avisEntraineur",
       "deferre",
-      "dernierRapportDirect",
-      "dernierRapportReference",
       "driver",
       "driverChange",
       "eleveur",
@@ -66,6 +64,7 @@
       "entraineur",
       "gainsParticipant",
       "handicapDistance",
+      "handicapPoids",
       "idCheval",
       "indicateurInedit",
       "jumentPleine",
@@ -80,7 +79,6 @@
       "nombreVictoires",
       "numPmu",
       "oeilleres",
-      "placeCorde",
       "poidsConditionMonteChange",
       "proprietaire",
       "race",
