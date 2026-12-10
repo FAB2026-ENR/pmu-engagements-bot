@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "champs": {
     "course": [
-      "arriveeDefinitive",
       "cached",
       "cagnottes",
       "categorieParticularite",
@@ -16,7 +15,6 @@
       "discipline",
       "distance",
       "distanceUnit",
-      "dureeCourse",
       "ecuries",
       "epcPourTousParis",
       "formuleChampLibreIndisponible",
@@ -24,8 +22,6 @@
       "hasEParis",
       "heureDepart",
       "hippodrome",
-      "incidents",
-      "isArriveeDefinitive",
       "isDepartAJPlusUn",
       "isDepartImminent",
       "libelle",
@@ -44,7 +40,6 @@
       "numOrdre",
       "numReunion",
       "numSocieteMere",
-      "ordreArrivee",
       "parcours",
       "pariMultiCourses",
       "pariSpecial",
@@ -61,7 +56,6 @@
       "age",
       "allure",
       "avisEntraineur",
-      "commentaireApresCourse",
       "deferre",
       "dernierRapportDirect",
       "dernierRapportReference",
@@ -86,17 +80,14 @@
       "nombreVictoires",
       "numPmu",
       "oeilleres",
-      "ordreArrivee",
       "placeCorde",
       "poidsConditionMonteChange",
       "proprietaire",
       "race",
-      "reductionKilometrique",
       "robe",
       "sexe",
       "statut",
       "supplement",
-      "tempsObtenu",
       "urlCasaque"
     ]
   }
