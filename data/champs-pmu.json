@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "champs": {
     "course": [
       "cached",
@@ -52,14 +52,11 @@
       "replayDisponible",
       "specialite",
       "statut",
-      "timezoneOffset",
-      "typePiste"
+      "timezoneOffset"
     ],
     "cheval": [
       "age",
       "allure",
-      "dernierRapportDirect",
-      "dernierRapportReference",
       "driver",
       "driverChange",
       "eleveur",
