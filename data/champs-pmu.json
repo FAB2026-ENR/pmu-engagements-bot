@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "champs": {
     "course": [
       "cached",
@@ -9,7 +9,6 @@
       "conditionAge",
       "conditionSexe",
       "conditions",
-      "corde",
       "courseExclusiveInternet",
       "courseTrackee",
       "departImminent",
@@ -46,20 +45,16 @@
       "pariSpecial",
       "paris",
       "participants",
-      "penetrometre",
       "pronosticsExpires",
       "rapportsDefinitifsDisponibles",
       "replayDisponible",
       "specialite",
       "statut",
-      "timezoneOffset",
-      "typePiste"
+      "timezoneOffset"
     ],
     "cheval": [
       "age",
       "allure",
-      "dernierRapportDirect",
-      "dernierRapportReference",
       "driver",
       "driverChange",
       "eleveur",
@@ -67,7 +62,6 @@
       "entraineur",
       "gainsParticipant",
       "handicapPoids",
-      "handicapValeur",
       "idCheval",
       "indicateurInedit",
       "jumentPleine",
@@ -85,8 +79,6 @@
       "oeilleres",
       "pays",
       "paysEntrainement",
-      "placeCorde",
-      "poidsConditionMonte",
       "poidsConditionMonteChange",
       "proprietaire",
       "race",
@@ -94,7 +86,6 @@
       "sexe",
       "statut",
       "supplement",
-      "tauxReclamation",
       "urlCasaque"
     ]
   }

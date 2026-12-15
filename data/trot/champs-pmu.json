@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "champs": {
     "course": [
       "cached",
@@ -8,7 +8,6 @@
       "categorieStatut",
       "conditionSexe",
       "conditions",
-      "corde",
       "courseExclusiveInternet",
       "courseTrackee",
       "departImminent",
@@ -55,10 +54,6 @@
     "cheval": [
       "age",
       "allure",
-      "avisEntraineur",
-      "deferre",
-      "dernierRapportDirect",
-      "dernierRapportReference",
       "driver",
       "driverChange",
       "eleveur",
@@ -66,7 +61,6 @@
       "entraineur",
       "gainsParticipant",
       "handicapDistance",
-      "handicapPoids",
       "idCheval",
       "indicateurInedit",
       "jumentPleine",
@@ -81,10 +75,10 @@
       "nombreVictoires",
       "numPmu",
       "oeilleres",
+      "placeCorde",
       "poidsConditionMonteChange",
       "proprietaire",
       "race",
-      "robe",
       "sexe",
       "statut",
       "supplement",
