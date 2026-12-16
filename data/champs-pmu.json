@@ -46,16 +46,19 @@
       "pariSpecial",
       "paris",
       "participants",
+      "penetrometre",
       "pronosticsExpires",
       "rapportsDefinitifsDisponibles",
       "replayDisponible",
       "specialite",
       "statut",
-      "timezoneOffset"
+      "timezoneOffset",
+      "typePiste"
     ],
     "cheval": [
       "age",
       "allure",
+      "dernierRapportDirect",
       "driver",
       "driverChange",
       "eleveur",
