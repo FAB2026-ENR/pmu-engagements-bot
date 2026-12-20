@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-19T23:58:39.321639+00:00",
+  "generatedAt": "2026-12-20T11:29:42.085810+00:00",
   "entries": [
     {
       "reunion": "R1",
@@ -641,6 +641,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -692,6 +693,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -743,6 +745,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -794,6 +797,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -844,6 +848,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -894,6 +899,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -944,6 +950,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -995,6 +1002,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1046,6 +1054,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1097,6 +1106,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1148,6 +1158,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1199,6 +1210,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "EUROPEENNE_AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -6430,7 +6442,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6481,7 +6493,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6532,7 +6544,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6583,7 +6595,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6634,7 +6646,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6685,7 +6697,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6736,7 +6748,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6787,7 +6799,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6837,7 +6849,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6888,7 +6900,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6938,7 +6950,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -6989,7 +7001,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -7040,7 +7052,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -7091,7 +7103,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -7142,7 +7154,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -7193,7 +7205,7 @@
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX DES SUPPORTERS"
@@ -7245,7 +7257,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7297,7 +7309,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7349,7 +7361,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7401,7 +7413,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7453,7 +7465,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7505,7 +7517,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7557,7 +7569,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7608,7 +7620,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7660,7 +7672,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7711,7 +7723,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7763,7 +7775,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7815,7 +7827,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7867,7 +7879,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7919,7 +7931,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -7971,7 +7983,7 @@
         "nombreDeclaresPartants": 15,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -8790,7 +8802,7 @@
       "reunion": "R4",
       "course": "C4",
       "cheval": "MONDIAL DE FAVEROL",
-      "jockey": "TH. DROMIGNY",
+      "jockey": "R. MARTY",
       "entraineur": "S. ROGER",
       "musique": "Da5a8a6a0a3aDa6a(25)8a",
       "prixJour": 17500,
@@ -8807,7 +8819,7 @@
         "nombrePlacesTroisieme": 1,
         "age": 4,
         "sexe": "HONGRES",
-        "driverChange": false,
+        "driverChange": true,
         "jumentPleine": false,
         "indicateurInedit": false,
         "supplement": 0,
@@ -8950,6 +8962,7 @@
       "prixMoyen": null,
       "infosCheval": {
         "deferre": "PROTEGE_ANTERIEURS_DEFERRRE_POSTERIEURS",
+        "poidsConditionMonte": 0,
         "handicapDistance": 2800,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 27,
@@ -12701,6 +12714,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "EUROPEENNE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -12755,6 +12769,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "EUROPEENNE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -12809,6 +12824,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "EUROPEENNE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -12870,7 +12886,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -13090,7 +13106,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -13647,7 +13663,7 @@
             "nombreDeclaresPartants": 15,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -13702,7 +13718,7 @@
             "nombreDeclaresPartants": 15,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -13761,7 +13777,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -13871,6 +13887,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "EUROPEENNE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -14206,6 +14223,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "EUROPEENNE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -14879,7 +14897,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -15326,7 +15344,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -15380,7 +15398,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -15606,7 +15624,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -17228,7 +17246,7 @@
             "nombreDeclaresPartants": 15,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -17342,7 +17360,7 @@
             "nombreDeclaresPartants": 15,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -17677,7 +17695,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -18117,7 +18135,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -18837,7 +18855,7 @@
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX DES SUPPORTERS"
@@ -18892,7 +18910,7 @@
             "nombreDeclaresPartants": 15,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -18952,7 +18970,7 @@
             "nombreDeclaresPartants": 15,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LA FORET DU GAVRE"
@@ -19616,6 +19634,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "EUROPEENNE_AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -19748,7 +19767,7 @@
           "reunion": "R4",
           "course": "C4",
           "cheval": "MONDIAL DE FAVEROL",
-          "jockey": "TH. DROMIGNY",
+          "jockey": "R. MARTY",
           "entraineur": "S. ROGER",
           "musique": "Da5a8a6a0a3aDa6a(25)8a",
           "prixJour": 17500,
@@ -19765,7 +19784,7 @@
             "nombrePlacesTroisieme": 1,
             "age": 4,
             "sexe": "HONGRES",
-            "driverChange": false,
+            "driverChange": true,
             "jumentPleine": false,
             "indicateurInedit": false,
             "supplement": 0,
@@ -21053,6 +21072,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "EUROPEENNE_AUTOSTART",
             "conditionSexe": "FEMELLES",
