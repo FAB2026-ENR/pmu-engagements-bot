@@ -1,6 +1,6 @@
 {
   "version": "9-trot2",
-  "generatedAt": "2026-12-23T01:38:37.581184+00:00",
+  "generatedAt": "2026-12-24T01:45:13.848334+00:00",
   "jours": [
     {
       "date": "2026-10-07",
@@ -390,6 +390,11 @@
     {
       "date": "2026-12-23",
       "partants": 335,
+      "avecArrivee": 0
+    },
+    {
+      "date": "2026-12-24",
+      "partants": 246,
       "avecArrivee": 0
     }
   ],
