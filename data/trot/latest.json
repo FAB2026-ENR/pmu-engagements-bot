@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T01:32:15.541862+00:00",
+  "generatedAt": "2026-12-26T12:17:18.781942+00:00",
   "entries": [
     {
       "reunion": "R1",
@@ -991,6 +991,7 @@
       "prixPrec": null,
       "prixMoyen": null,
       "infosCheval": {
+        "poidsConditionMonte": 0,
         "handicapDistance": 2175,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 15,
@@ -2215,7 +2216,7 @@
       "reunion": "R1",
       "course": "C4",
       "cheval": "HANNAH",
-      "jockey": "JULIEN RAFFESTIN",
+      "jockey": "F. DESMIGNEUX",
       "entraineur": "Julien RAFFESTIN",
       "musique": "8m6m0a6a9a0m9a6m2m2m",
       "prixJour": 75000,
@@ -2232,7 +2233,7 @@
         "nombrePlacesTroisieme": 9,
         "age": 9,
         "sexe": "FEMELLES",
-        "driverChange": false,
+        "driverChange": true,
         "jumentPleine": false,
         "indicateurInedit": false,
         "supplement": 0,
@@ -7689,6 +7690,7 @@
       "infosCheval": {
         "deferre": "PROTEGE_ANTERIEURS",
         "handicapPoids": 570,
+        "poidsConditionMonte": 0,
         "handicapDistance": 2700,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 29,
@@ -15912,6 +15914,7 @@
           "prixPrec": null,
           "prixMoyen": null,
           "infosCheval": {
+            "poidsConditionMonte": 0,
             "handicapDistance": 2175,
             "oeilleres": "SANS_OEILLERES",
             "nombreCourses": 15,
