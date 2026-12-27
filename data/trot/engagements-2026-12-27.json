@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T01:00:09.988307+00:00",
+  "generatedAt": "2026-12-27T12:31:31.964256+00:00",
   "entries": [
     {
       "reunion": "R1",
@@ -45,7 +45,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -97,7 +97,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -149,7 +149,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -201,7 +201,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -253,7 +253,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -305,7 +305,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -357,7 +357,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -409,7 +409,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -461,7 +461,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -513,7 +513,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -565,7 +565,7 @@
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "EUROPEENNE",
         "conditionSexe": "MALES_ET_HONGRES",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "MONTE",
         "specialite": "TROT_MONTE",
         "libelle": "PRIX DE LENS"
@@ -586,6 +586,7 @@
       "prixMoyen": null,
       "infosCheval": {
         "deferre": "PROTEGE_POSTERIEURS",
+        "poidsConditionMonte": 0,
         "handicapDistance": 2175,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 9,
@@ -1326,6 +1327,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1377,6 +1379,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1428,6 +1431,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1479,6 +1483,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1530,6 +1535,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1581,6 +1587,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1632,6 +1639,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1683,6 +1691,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1734,6 +1743,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1784,6 +1794,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1835,6 +1846,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -1886,6 +1898,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "FEMELLES",
@@ -4039,6 +4052,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4090,6 +4104,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4141,6 +4156,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4192,6 +4208,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4243,6 +4260,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4294,6 +4312,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4345,6 +4364,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4396,6 +4416,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4447,6 +4468,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4499,6 +4521,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4550,6 +4573,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4601,6 +4625,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4652,6 +4677,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4703,6 +4729,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4754,6 +4781,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4805,6 +4833,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4856,6 +4885,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -4907,6 +4937,7 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "GRANDE PISTE",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 18,
         "categorieParticularite": "INTERNATIONALE_AUTOSTART",
         "conditionSexe": "FEMELLES_ET_MALES",
@@ -6190,10 +6221,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6239,10 +6271,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6289,10 +6322,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6339,10 +6373,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6389,10 +6424,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6438,10 +6474,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6488,10 +6525,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6537,10 +6575,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 8,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -6590,7 +6629,7 @@
         "nombreDeclaresPartants": 7,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -6640,7 +6679,7 @@
         "nombreDeclaresPartants": 7,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -6689,7 +6728,7 @@
         "nombreDeclaresPartants": 7,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -6739,7 +6778,7 @@
         "nombreDeclaresPartants": 7,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -6789,7 +6828,7 @@
         "nombreDeclaresPartants": 7,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -6838,7 +6877,7 @@
         "nombreDeclaresPartants": 7,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -6887,7 +6926,7 @@
         "nombreDeclaresPartants": 7,
         "categorieParticularite": "INCONNU",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -6933,10 +6972,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -6983,10 +7023,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7032,10 +7073,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7081,10 +7123,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7130,10 +7173,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7179,10 +7223,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7228,10 +7273,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7277,10 +7323,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7327,10 +7374,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7351,6 +7399,7 @@
       "prixMoyen": null,
       "infosCheval": {
         "placeCorde": 10,
+        "poidsConditionMonte": 0,
         "handicapDistance": 2600,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 0,
@@ -7376,10 +7425,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7426,10 +7476,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7475,10 +7526,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7525,10 +7577,11 @@
       "infosCourse": {
         "distance": 2600,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -7574,10 +7627,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7623,10 +7677,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7672,10 +7727,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7721,10 +7777,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7770,10 +7827,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7819,10 +7877,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7868,10 +7927,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7892,6 +7952,7 @@
       "prixMoyen": null,
       "infosCheval": {
         "placeCorde": 8,
+        "poidsConditionMonte": 0,
         "handicapDistance": 2100,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 0,
@@ -7917,10 +7978,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -7966,10 +8028,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -8015,10 +8078,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -8064,10 +8128,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -8113,10 +8178,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -8162,10 +8228,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -8211,10 +8278,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 14,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -8260,10 +8328,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8309,10 +8378,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8358,10 +8428,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8408,10 +8479,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8457,10 +8529,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8507,10 +8580,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8556,10 +8630,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8606,10 +8681,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8655,10 +8731,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 9,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -8704,10 +8781,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -8753,10 +8831,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -8802,10 +8881,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -8852,10 +8932,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -8901,10 +8982,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -8950,10 +9032,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -9000,10 +9083,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -9049,10 +9133,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -9098,10 +9183,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -9147,10 +9233,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -9197,10 +9284,11 @@
       "infosCourse": {
         "distance": 2100,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 11,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
-        "categorieStatut": "A_PARTIR",
+        "categorieStatut": "ARRIVEE",
         "discipline": "ATTELE",
         "specialite": "TROT_ATTELE",
         "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -9247,6 +9335,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9297,6 +9386,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9347,6 +9437,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9398,6 +9489,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9449,6 +9541,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9500,6 +9593,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9551,6 +9645,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9601,6 +9696,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9652,6 +9748,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9702,6 +9799,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9753,6 +9851,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9804,6 +9903,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9855,6 +9955,7 @@
       "infosCourse": {
         "distance": 2700,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -9906,6 +10007,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -9956,6 +10058,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10007,6 +10110,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10057,6 +10161,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10107,6 +10212,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10157,6 +10263,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10208,6 +10315,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10258,6 +10366,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10308,6 +10417,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10358,6 +10468,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10409,6 +10520,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10459,6 +10571,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10509,6 +10622,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 13,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -10560,6 +10674,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10611,6 +10726,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10662,6 +10778,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10713,6 +10830,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10763,6 +10881,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10814,6 +10933,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10865,6 +10985,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10916,6 +11037,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -10967,6 +11089,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11018,6 +11141,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11068,6 +11192,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11118,6 +11243,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11169,6 +11295,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11220,6 +11347,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11270,6 +11398,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11320,6 +11449,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 16,
         "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
         "conditionSexe": "TOUS_CHEVAUX",
@@ -11371,6 +11501,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11422,6 +11553,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11473,6 +11605,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11524,6 +11657,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11575,6 +11709,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11626,6 +11761,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11677,6 +11813,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11728,6 +11865,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11779,6 +11917,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11830,6 +11969,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11881,6 +12021,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -11932,6 +12073,7 @@
       "infosCourse": {
         "distance": 2150,
         "parcours": "",
+        "corde": "CORDE_GAUCHE",
         "nombreDeclaresPartants": 12,
         "categorieParticularite": "AUTOSTART",
         "conditionSexe": "MALES_ET_HONGRES",
@@ -14638,6 +14780,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -14692,6 +14835,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -14747,6 +14891,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -14801,6 +14946,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -15193,6 +15339,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15247,6 +15394,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -15359,6 +15507,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15413,6 +15562,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -15472,6 +15622,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -15752,10 +15903,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -15808,7 +15960,7 @@
             "nombreDeclaresPartants": 7,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -15857,10 +16009,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -15910,10 +16063,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -15962,10 +16116,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -16014,10 +16169,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -16066,10 +16222,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -16119,10 +16276,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -16171,10 +16329,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -16224,10 +16383,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -16282,6 +16442,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -16336,6 +16497,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -16503,6 +16665,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -16557,6 +16720,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -16611,6 +16775,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16664,6 +16829,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -16884,6 +17050,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -16938,6 +17105,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -17272,6 +17440,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -17442,10 +17611,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -17495,10 +17665,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -17547,10 +17718,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -17599,10 +17771,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -17657,10 +17830,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -17710,10 +17884,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -17762,10 +17937,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -17814,10 +17990,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -17866,10 +18043,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -17919,10 +18097,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -17971,10 +18150,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -18030,6 +18210,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18084,6 +18265,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -18198,7 +18380,7 @@
             "nombreDeclaresPartants": 7,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -18247,10 +18429,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -18299,10 +18482,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -18351,10 +18535,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -18403,10 +18588,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -18460,10 +18646,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -18512,10 +18699,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -18572,7 +18760,7 @@
             "nombreDeclaresPartants": 7,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -18621,10 +18809,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -18673,10 +18862,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -18725,10 +18915,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -18777,10 +18968,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -18829,10 +19021,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -18881,10 +19074,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -18939,6 +19133,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -19333,6 +19528,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19386,6 +19582,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19552,6 +19749,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -19606,6 +19804,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -19771,10 +19970,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -19823,10 +20023,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -19879,7 +20080,7 @@
             "nombreDeclaresPartants": 7,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -19929,10 +20130,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -19987,10 +20189,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -20039,10 +20242,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -20091,10 +20295,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -20144,10 +20349,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -20196,10 +20402,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -20248,10 +20455,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -20306,10 +20514,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -20359,10 +20568,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -20391,6 +20601,7 @@
           "prixMoyen": null,
           "infosCheval": {
             "deferre": "PROTEGE_POSTERIEURS",
+            "poidsConditionMonte": 0,
             "handicapDistance": 2175,
             "oeilleres": "SANS_OEILLERES",
             "nombreCourses": 9,
@@ -20530,10 +20741,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -20582,10 +20794,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 9,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GROBER PREIS VON OSTERREICH 2026        AUTRICHE"
@@ -20640,6 +20853,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -20915,6 +21129,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -21142,6 +21357,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -21196,6 +21412,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -21250,6 +21467,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -21308,10 +21526,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 8,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX MONT MAUDIT                        AUTRICHE"
@@ -21364,7 +21583,7 @@
             "nombreDeclaresPartants": 7,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -21416,7 +21635,7 @@
             "nombreDeclaresPartants": 7,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -21469,7 +21688,7 @@
             "nombreDeclaresPartants": 7,
             "categorieParticularite": "INCONNU",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PRIX TOUR TROTTEUR FRANCAIS             AUTRICHE"
@@ -21493,6 +21712,7 @@
           "prixMoyen": null,
           "infosCheval": {
             "placeCorde": 10,
+            "poidsConditionMonte": 0,
             "handicapDistance": 2600,
             "oeilleres": "SANS_OEILLERES",
             "nombreCourses": 0,
@@ -21518,10 +21738,11 @@
           "infosCourse": {
             "distance": 2600,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "GEBURTSTAGSRENNEN FUR CONSTANTIN        AUTRICHE"
@@ -21570,10 +21791,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -21622,10 +21844,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -21680,6 +21903,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -21734,6 +21958,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -21797,7 +22022,7 @@
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "EUROPEENNE",
             "conditionSexe": "MALES_ET_HONGRES",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LENS"
@@ -21852,7 +22077,7 @@
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "EUROPEENNE",
             "conditionSexe": "MALES_ET_HONGRES",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LENS"
@@ -21956,6 +22181,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "FEMELLES",
@@ -22177,6 +22403,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -22231,6 +22458,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -22285,6 +22513,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -22611,6 +22840,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -22664,6 +22894,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -22831,6 +23062,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -23111,6 +23343,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -23165,6 +23398,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -23219,6 +23453,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -23336,7 +23571,7 @@
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "EUROPEENNE",
             "conditionSexe": "MALES_ET_HONGRES",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LENS"
@@ -23446,6 +23681,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -23499,6 +23735,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -23552,6 +23789,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -23606,6 +23844,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -24155,6 +24394,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -24209,6 +24449,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -24268,6 +24509,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -24322,6 +24564,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -24376,6 +24619,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -24435,6 +24679,7 @@
           "infosCourse": {
             "distance": 2700,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -24489,6 +24734,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 16,
             "categorieParticularite": "APPRENTIS_LADS_JOCKEYS_AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
@@ -24710,6 +24956,7 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "GRANDE PISTE",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 18,
             "categorieParticularite": "INTERNATIONALE_AUTOSTART",
             "conditionSexe": "FEMELLES_ET_MALES",
@@ -24882,6 +25129,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -24936,6 +25184,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 12,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -25317,6 +25566,7 @@
           "infosCourse": {
             "distance": 2150,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 13,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "MALES_ET_HONGRES",
@@ -25434,7 +25684,7 @@
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "EUROPEENNE",
             "conditionSexe": "MALES_ET_HONGRES",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "MONTE",
             "specialite": "TROT_MONTE",
             "libelle": "PRIX DE LENS"
@@ -25596,10 +25846,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 14,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "PMU-FINALE DES TRABERSPORTKLUBS         AUTRICHE"
@@ -25649,10 +25900,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
@@ -25701,10 +25953,11 @@
           "infosCourse": {
             "distance": 2100,
             "parcours": "",
+            "corde": "CORDE_GAUCHE",
             "nombreDeclaresPartants": 11,
             "categorieParticularite": "AUTOSTART",
             "conditionSexe": "TOUS_CHEVAUX",
-            "categorieStatut": "A_PARTIR",
+            "categorieStatut": "ARRIVEE",
             "discipline": "ATTELE",
             "specialite": "TROT_ATTELE",
             "libelle": "\"PRODRIVE FAHRSCHUL-GRUPPE\" MIT 6       AUTRICHE"
