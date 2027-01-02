@@ -1,6 +1,6 @@
 {
   "version": 9,
-  "generatedAt": "2027-01-01T02:01:55.932355+00:00",
+  "generatedAt": "2027-01-02T02:09:22.504595+00:00",
   "jours": [
     {
       "date": "2026-10-02",
@@ -450,6 +450,11 @@
     {
       "date": "2027-01-01",
       "partants": 131,
+      "avecArrivee": 0
+    },
+    {
+      "date": "2027-01-02",
+      "partants": 177,
       "avecArrivee": 0
     }
   ],
