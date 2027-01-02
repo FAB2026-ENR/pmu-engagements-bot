@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T12:54:37.385403+00:00",
+  "generatedAt": "2027-01-02T14:04:36.719633+00:00",
   "entries": [
     {
       "reunion": "R4",
@@ -172,7 +172,7 @@
       "reunion": "R4",
       "course": "C1",
       "cheval": "MORNING FIVE",
-      "jockey": "M.JUSTUM",
+      "jockey": "A. BARON",
       "entraineur": "GER .LECOMTE",
       "musique": "(26)5p7p7p9p5p5p3p5p",
       "prixJour": 14400,
@@ -190,7 +190,7 @@
         "nombrePlacesTroisieme": 5,
         "age": 10,
         "sexe": "HONGRES",
-        "driverChange": false,
+        "driverChange": true,
         "jumentPleine": false,
         "indicateurInedit": false,
         "supplement": 0,
@@ -5698,6 +5698,7 @@
         "placeCorde": 5,
         "handicapValeur": 29.0,
         "handicapPoids": 590,
+        "poidsConditionMonte": 0,
         "oeilleres": "SANS_OEILLERES",
         "nombreCourses": 5,
         "nombreVictoires": 0,
